@@ -1,6 +1,6 @@
 ## 1. 인공지능 모델 소개
 
-1. Category and Attribute Predictor : 의류 카테고리/속석 분류 모델
+1. Category and Attribute Predictor : 의류 카테고리/속성 분류 모델
 2. In-shop : 의류 유사도 분석 모델
 
 ## 2. Setup
